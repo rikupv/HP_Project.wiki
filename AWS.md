@@ -29,3 +29,6 @@ SSL/TLS証明書発行サービス。ACMを使用することによって簡単�
 ### SSL
 SSL/TLSの違い
 https://ssl.sakura.ad.jp/column/ssl_tls/
+
+
+# 今回のAWS使用の実装方法
