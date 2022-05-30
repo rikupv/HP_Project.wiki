@@ -31,4 +31,7 @@ SSL/TLSの違い
 https://ssl.sakura.ad.jp/column/ssl_tls/
 
 
-# 今回のAWS使用の実装方法
+# 今回のAWS実装流れ
+### EC2の立ち上げ
+こちらを参照
+https://aws.amazon.com/jp/ec2/getting-started/
