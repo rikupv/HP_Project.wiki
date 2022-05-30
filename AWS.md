@@ -32,6 +32,12 @@ https://ssl.sakura.ad.jp/column/ssl_tls/
 
 
 # 今回のAWS実装流れ
+### ドメインの取得
+<img src="https://user-images.githubusercontent.com/64123382/171008094-bf6a1e0a-d935-4cb8-b9e3-13e705bb74f8.png" width="500px">
+
+
 ### EC2の立ち上げ
 こちらを参照
 https://aws.amazon.com/jp/ec2/getting-started/
+
+### EC2とELB(ALB)の連携
