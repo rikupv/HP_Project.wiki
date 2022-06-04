@@ -75,22 +75,32 @@ https://qiita.com/kono-hiroki/items/86af406d95f325b32e4e <br>
 三種類あるALBを選択
 
 <img src="https://user-images.githubusercontent.com/64123382/171992715-99c9d065-d698-4f3c-ae9d-d94910080e90.png" width="700px"><br>
-使用しているEC2を選択
+使用しているEC2を選択<br>
+EC2のサブネットIDをみる。サブネットとVPCの違いは下記↓<br>
+https://docs.aws.amazon.com/ja_jp/vpc/latest/userguide/VPC_Subnets.html
 
 
+<img src="https://user-images.githubusercontent.com/64123382/171999921-c5f917c9-c410-46a8-a1a7-642b4bf5ff23.png" width="700px"><br>
+ターゲットグループの設定<br>
 
-### ホストゾーンの作成
-<img src="https://user-images.githubusercontent.com/64123382/171178462-f206b19d-2d92-4266-8cae-5b8e87fc9304.png" width="700px"><br>
-<img src="https://user-images.githubusercontent.com/64123382/171178768-e4566541-d50c-4e4f-b1c5-3cf2923b5aba.png" width="700px"><br>
+http1.1とhttp2についてわかりやすく説明↓<br>
+https://blog.redbox.ne.jp/http2-cdn.html
 
+<img src="https://user-images.githubusercontent.com/64123382/172000316-eaffb32a-bf6c-4ae6-99bc-448c748e5684.png" width="700px"><br>
+インスタンスをターゲットに追加する　ポートはさきほど80で受けとっていたので80を指定する
 
+<img src="https://user-images.githubusercontent.com/64123382/172000076-822f6f1b-0487-459e-be81-0550d90569f6.png" width="700px"><br>
+ELBの設定　ACMや上記で作成したターゲットグループを指定する
 
+<img src="https://user-images.githubusercontent.com/64123382/172008125-1612a96a-b58b-40f2-b8ff-a6c1aa9d4a91.png" width="700px"><br>
+ポート番号を8080にすると良い。ALB経由だけでEC2へアクセスできるようになる
 
 
 
 <img src="https://user-images.githubusercontent.com/64123382/171181115-0ff3eb19-91b7-40fc-b6e9-638392059535.png" width="500px">
 
-
+ヘルスチェックで403出たときの対応↓<br>
+https://qiita.com/tsukamoto/items/04f04eaff131275a929d<br>
 
 
 ### EC2の立ち上げ
