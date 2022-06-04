@@ -49,6 +49,7 @@ https://docs.aws.amazon.com/ja_jp/vpc/latest/userguide/VPC_Subnets.html
 
 <img src="https://user-images.githubusercontent.com/64123382/171999921-c5f917c9-c410-46a8-a1a7-642b4bf5ff23.png" width="700px"><br>
 ターゲットグループの設定<br>
+上記はHTTPSになっているがHTTPでアクセス(EC2に対して)するようにする
 
 http1.1とhttp2についてわかりやすく説明↓<br>
 https://blog.redbox.ne.jp/http2-cdn.html
