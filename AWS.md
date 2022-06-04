@@ -93,11 +93,10 @@ https://blog.redbox.ne.jp/http2-cdn.html
 ELBの設定　ACMや上記で作成したターゲットグループを指定する
 
 <img src="https://user-images.githubusercontent.com/64123382/172008125-1612a96a-b58b-40f2-b8ff-a6c1aa9d4a91.png" width="700px"><br>
-ポート番号を8080にすると良い。ALB経由だけでEC2へアクセスできるようになる
+ポート番号を8080にすると良い。ALB経由だけでEC2へアクセスできるようになる<br>
+→できなかったALB経由だけでアクセスできるようなインバウンドルールを考えるのが次の課題。
 
 
-
-<img src="https://user-images.githubusercontent.com/64123382/171181115-0ff3eb19-91b7-40fc-b6e9-638392059535.png" width="500px">
 
 ヘルスチェックで403出たときの対応↓<br>
 https://qiita.com/tsukamoto/items/04f04eaff131275a929d<br>
