@@ -138,4 +138,14 @@ https://www.buildinsider.net/web/jqueryref/060<br>
 processData:デフォルトcontentTypeに合わせてデータを変換するかどうかを指定<br>
 
 jQueryリファレンス<br>
-http://semooh.jp/jquery/api/ajax/jQuery.ajax/options/
+http://semooh.jp/jquery/api/ajax/jQuery.ajax/options/<br>
+
+
+```
+ }).done(function(){
+        $('#summernote').summernote('insertImage', './news_image/'+file.name);
+    });
+```
+参考URL 今回はURLを指定(news_imageフォルダはstatic配下に作成)<br>
+https://summernote.org/deep-dive/#insertimage
+
