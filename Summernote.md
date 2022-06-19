@@ -149,3 +149,22 @@ http://semooh.jp/jquery/api/ajax/jQuery.ajax/options/<br>
 参考URL 今回はURLを指定(news_imageフォルダはstatic配下に作成)<br>
 https://summernote.org/deep-dive/#insertimage
 
+
+
+```
+ String fileName = file.getOriginalFilename();
+       
+        try {
+            Path filePath = new ClassPathResource("./static/news_image/").getFile().toPath();
+            Path FilePath = filePath.resolve(fileName);
+            // //アップロードファイルをバイト値に変換
+            byte[] bytes  = file.getBytes();
+            // //バイト値を書き込む為のファイルを作成して指定したパスに格納
+            OutputStream stream = Files.newOutputStream(FilePath);
+
+            //ファイルに書き込み
+            stream.write(bytes);
+        } catch (IOException e) {
+            e.printStackTrace();
+        }
+```
