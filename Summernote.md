@@ -115,7 +115,7 @@ https://developer.mozilla.org/ja/docs/Web/API/FormData/FormData
 <br>
 
 
-非同期処理<br>
+#### 非同期処理<br>
 ajaxに関して<br>
 https://qiita.com/motoki0208/items/409ccf256e84017ea307
 ```
@@ -139,18 +139,19 @@ processData:デフォルトcontentTypeに合わせてデータを変換するか
 
 jQueryリファレンス<br>
 http://semooh.jp/jquery/api/ajax/jQuery.ajax/options/<br>
+<br>
 
-
+#### ajax処理後<br>
 ```
  }).done(function(){
         $('#summernote').summernote('insertImage', './news_image/'+file.name);
     });
 ```
 参考URL 今回はURLを指定(news_imageフォルダはstatic配下に作成)<br>
-https://summernote.org/deep-dive/#insertimage
+https://summernote.org/deep-dive/#insertimage<br>
+<br>
 
-
-
+#### 画像のアップロードの処理<br>
 ```
  String fileName = file.getOriginalFilename();
        
