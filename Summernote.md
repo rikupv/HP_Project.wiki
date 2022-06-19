@@ -169,3 +169,9 @@ https://summernote.org/deep-dive/#insertimage<br>
             e.printStackTrace();
         }
 ```
+<br>
+Path型のファイルパスを取得する。<br>
+ファイル名とファイルパスを結合させる<br>
+
+newOutputStreamに関して<br>
+https://docs.oracle.com/javase/jp/8/docs/api/java/nio/file/Files.html
