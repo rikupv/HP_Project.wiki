@@ -80,7 +80,7 @@ $(document).ready(function() {
                 }
             }
    });
-   function sendFile(file,editor) {
+   function sendFile(file) {
     var form_data = new FormData();
     form_data.append('file', file);
     $.ajax({
@@ -92,7 +92,7 @@ $(document).ready(function() {
       cache: false,
       contentType: false,
       processData: false,
-      }).done(function(data, textStatus, jqXHR){
+      }).done(function(){
         $('#summernote').summernote('insertImage', './news_image/'+file.name);
     });
    }
@@ -101,4 +101,41 @@ $(document).ready(function() {
 
 ```
 
-callbacks関数
+callbacks関数とは引数として関数の処理を引き渡せる<br>
+→非同期処理などの後に処理したい内容などを引き渡す(ここに関してはもう少し理解が必要)<br>
+https://sbfl.net/blog/2019/02/08/javascript-callback-func/
+<br>
+
+`var form_data = new FormData();`に関して<br>
+https://developer.mozilla.org/ja/docs/Web/API/FormData/FormData
+<br>
+
+Formデータオブジェクトを取得してform_data.append()でキーと値を入れることにより,指定したフォームの値を設定できる。<br>
+https://developer.mozilla.org/ja/docs/Web/API/FormData/FormData
+<br>
+
+
+非同期処理<br>
+ajaxに関して<br>
+https://qiita.com/motoki0208/items/409ccf256e84017ea307
+```
+ $.ajax({
+      data: form_data,
+      type: "POST",
+      contentType: false,
+      // 画像保存用のルート設定
+      url: './imageupload',
+      cache: false,
+      processData: false,
+      })
+```
+data:サーバへ送信するデータ<br>
+type:リクエストタイプ<br>
+contentType:データを送る際のコンテンツのタイプ。FormDataを送る時はfalse<br>
+url:今回はimageuploadでマッピング<br>
+cache:ブラウザのキャッシュを有効にするか、無効にするか　例↓<br>
+https://www.buildinsider.net/web/jqueryref/060<br>
+processData:デフォルトcontentTypeに合わせてデータを変換するかどうかを指定<br>
+
+jQueryリファレンス<br>
+http://semooh.jp/jquery/api/ajax/jQuery.ajax/options/
